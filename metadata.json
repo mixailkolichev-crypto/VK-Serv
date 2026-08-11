@@ -1,0 +1,6 @@
+{
+  "name": "VK-Sert",
+  "description": "Сертификация товаров и услуг под ключ в Казахстане и ЕАЭС — Центр сертификации ВК-Серт",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
